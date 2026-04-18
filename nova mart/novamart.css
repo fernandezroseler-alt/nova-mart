@@ -1,0 +1,42 @@
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HERO */
+.hero {
+    padding: 80px 20px;
+    background: url("image/bg.jpg") center/cover no-repeat;
+    border-radius: 12px;
+}
+
+/* CARDS */
+.product-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    background: #fff;
+    color: #000;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* BUTTONS */
+.btn {
+    border-radius: 10px;
+}
+
+/* CART */
+.list-group-item {
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+
+/* NAVBAR */
+.navbar {
+    border-bottom: 2px solid #444;
+}
